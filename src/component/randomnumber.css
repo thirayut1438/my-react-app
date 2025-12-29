@@ -1,0 +1,23 @@
+.randomnumber-title{
+text-align: center;
+}
+
+.randomnumber-number{
+    font-size: 10rem;
+    padding: 2rem;
+    border: 1px solid #eee;
+    border-radius: 0.5rem;
+}
+
+.randomnumber-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.randomnumber-button{
+    font-size: 2rem;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    width: 100%;
+}

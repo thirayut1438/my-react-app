@@ -1,0 +1,30 @@
+.home {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-header {
+  position: relative;
+  padding: 1rem 2rem;
+  background: #282c34;
+  color: white;
+}
+
+.home-header .toggleWrapper {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+.home-content {
+  flex: 1;
+  padding: 2rem;
+}
+
+.home-footer {
+  background: #f1f1f1;
+  padding: 1rem;
+}

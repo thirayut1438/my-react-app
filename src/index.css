@@ -1,0 +1,23 @@
+.home {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-header {
+  background: #282c34;
+  color: white;
+  padding: 2rem;
+}
+
+.home-content {
+  flex: 1;
+  padding: 2rem;
+}
+
+.home-footer {
+  background: #f1f1f1;
+  padding: 1rem;
+}
